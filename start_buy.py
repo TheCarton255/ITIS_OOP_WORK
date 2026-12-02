@@ -1,4 +1,4 @@
-# --- ЧАСТЬ A: Предметы и быстрый закуп ---
+#ЧАСТЬ A: Предметы и быстрый закуп
 
 class Item:
     def __init__(self, name, price, locked=False):
@@ -35,7 +35,7 @@ class QuickBuyCart:
         return total
 
 
-# --- ЧАСТЬ B: Скидки, форматтер цен и расчёт фарма ---
+#ЧАСТЬ B: Скидки, форматтер цен и расчёт фарма
 
 class Discount:
     def apply(self, amount):
@@ -97,7 +97,7 @@ class FarmCalculator:
         return need / speed
 
 
-# --- ОБЩАЯ ЧАСТЬ: Итоговый расчёт ---
+#ОБЩАЯ ЧАСТЬ: Итоговый расчёт
 
 class Checkout:
     def __init__(self, cart, discount=None):
@@ -122,8 +122,6 @@ class Checkout:
         print(f"Сумма без скидки (без замочков): {PriceFormatter.format(base_price)}")
         print(f"Итого со скидкой: {PriceFormatter.format(final_price)}")
 
-
-# --- ЗАПУСК С ВВОДОМ ЗНАЧЕНИЙ ---
 
 cart = QuickBuyCart()
 cart.add(Item("Power Treads", 1400))
